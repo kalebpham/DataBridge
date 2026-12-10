@@ -1,34 +1,3 @@
-# DataBridge
-
-**Connecting classroom learning with real-world data projects.**
-
-DataBridge is a proposed student-led club at the **University of Alberta** for students interested in statistics, data science, and programming. We plan to work on independent research and projects with community partners.
-
-The club is in development and has not yet received official student group recognition.
-
-## Club Structure
-
-### Two Project Streams
-
-| Stream | Focus |
-| --- | --- |
-| **Independent Research** | Students develop research questions, analyze data, and share their findings. |
-| **External Partner Projects** | Teams work with nonprofits, researchers, university departments, and community organizations on practical data problems. |
-
-Both streams are planned; our first pilot is an independent research project.
-
-### Executive Team
-
-- **Co-Presidents:** Estella Li and Kaleb Pham.
-- **Planned VP positions:** Finance, Marketing, and Events.
-
-### Research Team Roles
-
-- **Data Collection Specialist:** collect, clean, validate, and document the data.
-- **Research Analyst:** analyze the data, build models, and interpret results.
-- **Reporting Specialist:** prepare reports, visualizations, and public summaries.
-
-A **Project Coordinator** organizes tasks and timelines. For the pilot, Estella and Kaleb share the research responsibilities.
 
 ## Pilot Project 1: Can We Forecast Edmonton's Worst Pothole Weeks?
 
